@@ -1,5 +1,3 @@
-##### Starting a new project
-
 First, ensure that you add this task to your project's build.boot:
 ```clojure
 (deftask uranium
