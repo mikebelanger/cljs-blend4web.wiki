@@ -72,13 +72,14 @@ At this point, we have our basic project structure.  Here's what the `new-projec
 ```
 #### 2: Setting Up Blender
 
-Assuming you
-1. [Have Blender](http://www.blender.org/download)
-2. [Know how to install blender-addons](https://www.blender.org/manual/preferences/addons.html?highlight=addons#header) and therefore downloaded and installed the [blend4web add-on](https://www.blend4web.com/pub/blend4web_addon_16_09_2.zip).
-3. Have ensured [add-on has been enabled](https://www.blender.org/manual/preferences/addons.html?highlight=addons#enabling-and-disabling).
+Assuming you...
+  1. [Have Blender](http://www.blender.org/download)
+  2. [Know how to install blender-addons](https://www.blender.org/manual/preferences/addons.html?highlight=addons#header) and therefore downloaded and installed the [blend4web add-on](https://www.blend4web.com/pub/blend4web_addon_16_09_2.zip).
+  3. Have ensured [add-on has been enabled](https://www.blender.org/manual/preferences/addons.html?highlight=addons#enabling-and-disabling).
+  4. Somewhat comfortable with Blender and its interface.
 
-You are now ready for basic scene exporting!  Let's make a basic-cube scene.  Fire up Blender with the default cube in the middle.  You should see something like this:
-[blender startup screen]: https://github.com/mikebelanger/cljs-blend4web/wiki/Starting-a-new-project/
+..then you're ready for basic scene exporting!  Let's make a basic-cube scene.  Fire up Blender with the default cube in the middle.  You should see something like this:
+![blender startup screen]:(img/BlenderStartupScreen.png)
 
 
 #### 3: Build tooling with Boot
