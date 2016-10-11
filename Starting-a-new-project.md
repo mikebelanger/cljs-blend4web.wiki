@@ -154,6 +154,9 @@ Finally, let's define a task that will compile our code whenever we save our sou
     (target)
     (serve :port 8000)))
 ```
+* Important: you might notice cljs's optimizations are set to `simple`.  This
+is unfortunately the only optimization that works at the moment.  Here's [more information](https://github.com/mikebelanger/cljs-blend4web/issues/2) about the issue.
+
 #### 4: Making some basic clojure
 
 Let's re-open our core.cljs file we made in section 1.  Let's add a function called `start`:
@@ -188,7 +191,7 @@ Require in the "config" module (here it's `m-config`), and set it's `console_ver
 ```
 * Note the .set method is actually specific to m-config as well.  Kudos to the blend4web team for making it nicer to change object properties.
 
-At this point, we're ready to fire up our scene.  At this point, the entire `core.cljs` file should look like:
+We're ready to fire up our scene.  The entire `core.cljs` file should look like:
 ```clojure
 (ns new-project.core
   (:require blend4web))
