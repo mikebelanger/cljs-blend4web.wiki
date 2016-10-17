@@ -1,11 +1,11 @@
-* Note: This tutorial assumes you've successfully installed some prerequisite software.  If you haven't, please check out the [Developing Guide](https://github.com/mikebelanger/cljs-blend4web#developing).
-* Another note: This tutorial assumes you have some html, javascript, clojure, and clojurescript knowledge.  If you don't, or maybe just feel you're a little rusty, I recommend [Eloquent Javascript](http://eloquentjavascript.net/), [Brave Clojure](http://www.braveclojure.com/), and [The Second Edition of Modern Clojurescript](https://github.com/magomimmo/modern-cljs/tree/master/doc/second-edition). They're all free, but really well done.
-* Yet Another note: While you only need basic Blender knowledge to complete this tutorial, I recommend learning more about Blender to make more complex scenes.  I suggest [Blender Cookie](http://www.blendercookie.com/), [Blender Guru](http://www.blenderguru.com/) and [Blender Sushi](http://www.blendersushi.blogspot.com/).  [Blend4Web](http://www.blend4web.org/)'s tutorials are very transferable too.
-* Final Note: I've used the bash shell extensively here, which is specific to Linux and OS X.  If you're a Windows user, I suspect you can perform similar operations with Windows Powershell.  But I'm unsure, and I don't have access to a Windows machine.  If you know how to get this, please fork me/open an issue.
+* *Note:* This tutorial assumes you've successfully installed some prerequisite software.  If you haven't, please check out the [Installing Page](https://github.com/mikebelanger/cljs-blend4web#Installing).
+* *Another note:* This tutorial assumes you have some html, javascript, clojure, and clojurescript knowledge.  If you don't, or maybe just feel you're a little rusty, I recommend [Eloquent Javascript](http://eloquentjavascript.net/), [Brave Clojure](http://www.braveclojure.com/), and [The Second Edition of Modern Clojurescript](https://github.com/magomimmo/modern-cljs/tree/master/doc/second-edition). They're all free, but really well done.
+* *Yet Another note:* While you only need basic Blender knowledge to complete this tutorial, I recommend learning more about Blender to make more complex scenes.  I suggest [Blender Cookie](http://www.blendercookie.com/), [Blender Guru](http://www.blenderguru.com/) and [Blender Sushi](http://www.blendersushi.blogspot.com/).  [Blend4Web](http://www.blend4web.org/)'s tutorials are very transferable too.
+* *Final Note:* I've used the bash (Born Again SHell) shell extensively.  This is usual language that you type into a Terminal emulator such as Terminal.app or [iTerm 2](http://www.iterm2.com/). If you haven't tried using bash before, it might help to familiarize yourself first.  There's lots of free resources to learn this, [Bash Academy's Guide](http://guide.bash.academy/) will more than prepare you. Bash is also specific to Linux and OS X. While I suspect you can do similar commands on Windows with its Powershell tool, I'm unsure, as I don't have access to a Windows machine.  If you know how to get this, please fork me/open an issue.
 
 #### 1: Basic Project Structure
 
-Like most boot-based clojure projects, you'll have a directory with a build.boot file in its root. So on a *nix system, dial this into your terminal emulator of choice:
+Like most Boot-based clojure projects, you'll have a directory with a build.boot file in its root. So on a *nix system, dial this into your terminal emulator of choice:
 ```bash
 mkdir new-project
 cd new-project
@@ -44,7 +44,7 @@ Let's add another directory for our resources (.blend, .json, .bin, .html, [css 
 ```bash
 mkdir resources
 ```
-Let's make an `index.html` which will contain our cljs->blend4web code:
+Let's make an `index.html` which will point to our compiled JS code:
 ```bash
 touch resources/index.html
 ```
