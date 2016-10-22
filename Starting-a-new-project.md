@@ -149,12 +149,12 @@ Finally, let's define a task that will compile our code whenever we save our sou
   []
   (comp
     (watch)
-    (cljs :optimizations :simple)
+    (cljs :optimizations :none)
     (uranium)
     (target)
     (serve :port 8000)))
 ```
-* Important: you might notice cljs's optimizations are set to `simple`.  This
+* Important: you might notice cljs's optimizations are set to `none`.  This
 is unfortunately the only optimization that works at the moment.  Here's [more information](https://github.com/mikebelanger/cljs-blend4web/issues/2) about the issue.
 
 #### 4: Making some basic clojure
@@ -237,7 +237,7 @@ This is what our final `build.boot` should be:
   []
   (comp
     (watch)
-    (cljs :optimizations :simple)
+    (cljs :optimizations :none)
     (uranium)
     (target)
     (serve :port 8000)))
